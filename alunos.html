@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Academia das Divas | Alunos</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body data-page="alunos">
+<header class="topo">
+  <div class="subtitulo-topo">SISTEMA DE GESTÃO • INFORMÁTICA</div>
+  <a class="marca" href="index.html">Academia <span>das Divas</span></a>
+  <p class="frase-topo">Seu treino, sua rotina, seu brilho! ✨</p>
+  <nav>
+    <a href="index.html">Início</a>
+    <a class="ativo" href="alunos.html">Alunos</a>
+    <a href="frequencia.html">Frequência</a>
+    <a href="equipe.html">Equipe</a>
+  </nav>
+  <span class="estrela-topo">✦</span>
+</header>
+<main>
+<div class="titulo-secao"><span>02</span><h1>Área dos alunos</h1></div>
+<p class="descricao">Cadastre novos alunos e encontre os registros já existentes.</p>
+<div class="colunas">
+<section class="papel">
+<h2>✨ Novo cadastro</h2>
+<form id="formAluno">
+<label>Nome completo
+<input id="nome" required maxlength="80" placeholder="Digite o nome do aluno">
+</label>
+<label>Matrícula
+<input id="matricula" required maxlength="20" placeholder="Ex.: 2025001">
+</label>
+<label>Status da mensalidade
+<select id="status">
+<option value="Em dia">Em dia</option>
+<option value="Pendente">Pendente</option>
+</select>
+</label>
+<label>Ficha de treino
+<input id="treino" maxlength="100" placeholder="Ex.: Treino A">
+</label>
+<button class="botao" type="submit">Salvar cadastro +</button>
+<p id="mensagemCadastro" class="mensagem" aria-live="polite"></p>
+</form>
+</section>
+<section class="papel">
+<h2>💜 Alunos cadastrados</h2>
+<input id="busca" placeholder="Pesquisar por nome ou matrícula...">
+<div id="listaAlunos" class="lista">
+<p class="vazio">Carregando alunos...</p>
+</div>
+</section>
+</div>
+</main>
+<footer>ACADEMIA DAS DIVAS • PROJETO ACADÊMICO</footer>
+</body>
+</html>

@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Academia das Divas | Frequência</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body data-page="frequencia">
+<header class="topo">
+  <div class="subtitulo-topo">SISTEMA DE GESTÃO • INFORMÁTICA</div>
+  <a class="marca" href="index.html">Academia <span>das Divas</span></a>
+  <p class="frase-topo">Seu treino, sua rotina, seu brilho! ✨</p>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="alunos.html">Alunos</a>
+    <a class="ativo" href="frequencia.html">Frequência</a>
+    <a href="equipe.html">Equipe</a>
+  </nav>
+  <span class="estrela-topo">✦</span>
+</header>
+<main>
+<div class="titulo-secao"><span>03</span><h1>Controle de frequência</h1></div>
+<p class="descricao">Registre a presença dos alunos e organize a lista de espera.</p>
+<div class="colunas">
+<section class="papel">
+<h2>🎟️ Registrar check-in</h2>
+<form id="formCheckin">
+<label>Selecione o aluno
+<select id="alunoCheckin" required>
+<option value="">Escolha um aluno</option>
+</select>
+</label>
+<button class="botao" type="submit">Registrar presença</button>
+<p id="mensagemCheckin" class="mensagem" aria-live="polite"></p>
+</form>
+</section>
+<section class="papel">
+<h2>📋 Lista de espera</h2>
+<form id="formEspera">
+<label>Nome do aluno
+<input id="nomeEspera" required maxlength="80" placeholder="Nome para entrar na lista">
+</label>
+<button class="botao lilas-botao" type="submit">Adicionar à espera</button>
+</form>
+<div id="listaEspera" class="lista"></div>
+</section>
+</div>
+<section class="papel">
+<h2>⭐ Histórico de presenças</h2>
+<div id="historico" class="lista"></div>
+</section>
+</main>
+<footer>ACADEMIA DAS DIVAS • PROJETO ACADÊMICO</footer>
+</body>
+</html>

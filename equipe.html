@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Academia das Divas | Equipe</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body data-page="equipe">
+<header class="topo">
+  <div class="subtitulo-topo">SISTEMA DE GESTÃO • INFORMÁTICA</div>
+  <a class="marca" href="index.html">Academia <span>das Divas</span></a>
+  <p class="frase-topo">Seu treino, sua rotina, seu brilho! ✨</p>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="alunos.html">Alunos</a>
+    <a href="frequencia.html">Frequência</a>
+    <a class="ativo" href="equipe.html">Equipe</a>
+  </nav>
+  <span class="estrela-topo">✦</span>
+</header>
+<main>
+<div class="titulo-secao"><span>04</span><h1>Área da equipe</h1></div>
+<p class="descricao">Ferramentas demonstrativas para recepção e gerência da academia.</p>
+<div class="colunas">
+<section class="papel">
+<h2>🧾 Recepção — mensalidades</h2>
+<form id="formPagamento">
+<label>Selecione o aluno
+<select id="alunoPagamento" required>
+<option value="">Escolha um aluno</option>
+</select>
+</label>
+<button class="botao lilas-botao" type="submit">Registrar pagamento</button>
+<p id="mensagemPagamento" class="mensagem" aria-live="polite"></p>
+</form>
+</section>
+<section class="papel">
+<h2>🔐 Gerência — acesso</h2>
+<label>Selecione o aluno
+<select id="alunoAcesso">
+<option value="">Escolha um aluno</option>
+</select>
+</label>
+<div class="botoes">
+<button id="bloquear" class="botao perigo" type="button">Bloquear acesso</button>
+<button id="desbloquear" class="botao" type="button">Desbloquear</button>
+</div>
+<p id="mensagemAcesso" class="mensagem" aria-live="polite"></p>
+</section>
+</div>
+<section class="papel">
+<h2>🎁 Cupom demonstrativo</h2>
+<p>Digite o código <b>DIVAS10</b> para testar a validação do cupom.</p>
+<form id="formCupom" class="linha">
+<input id="cupom" placeholder="Código do cupom" required>
+<button class="botao lilas-botao" type="submit">Verificar cupom</button>
+</form>
+<p id="mensagemCupom" class="mensagem" aria-live="polite"></p>
+</section>
+</main>
+<footer>ACADEMIA DAS DIVAS • PROJETO ACADÊMICO</footer>
+</body>
+</html>
